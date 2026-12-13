@@ -4,6 +4,7 @@ Zbiór informacji o przypadkach w języku rosyjskim, ich odmianie, końcówkach 
 
 Wybierz podrozdział z paska bocznego:
 
+* [Dopełniacz (Родительный падеж)](dopelniacz.md)
 * [Biernik (Винительный падеж)](biernik.md)
 * [Miejscownik (Предложный падеж)](miejscownik.md)
 * [Przypadki miejscowości](przypadki-miejscowosci.md)

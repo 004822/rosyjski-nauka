@@ -11,6 +11,7 @@
   * [Przymiotniki odmiejscowe](przymiotniki-odmiejscowe.md)
   * [Stopniowanie przymiotników](stopniowanie-przymiotnikow.md)
 * [Przypadki](przypadki.md)
+  * [Dopełniacz (Родительный)](dopelniacz.md)
   * [Biernik (Винительный)](biernik.md)
   * [Miejscownik (Предложный)](miejscownik.md)
     * [Wyjątki miejscownika (-у / -ю)](wyjatki-miejscownika-rodzaju-meskiego.md)

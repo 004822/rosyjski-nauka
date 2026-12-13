@@ -1,47 +1,92 @@
 # Czasowniki na -овать / -ировать (Глаголы на -ОВА- / -ИРОВА-)
 
-Duża grupa czasowników rosyjskich — w większości zapożyczeń międzynarodowych — kończy się na **-овать**, **-евать** lub **-ировать**. Wszystkie odmieniają się według jednego schematu: cząstka **-ова-** / **-ева-** wypada, a w jej miejsce wchodzi **-у-**.
+To jedna z najbardziej regularnych grup czasowników rosyjskich. Bezokolicznik kończy się na **-овать**, **-евать** albo **-ировать**, a **wszystkie** czasowniki tej grupy odmieniają się dokładnie tak samo — niezależnie od tego, czy to zapożyczenie (`финанси́ровать`), czy słowo rodzime (`рисова́ть`).
+
+Dlatego wystarczy zrozumieć jedną regułę, żeby poprawnie odmienić kilkaset czasowników.
 
 ---
 
-### 1. Zasada: -ОВА- / -ЕВА- → -У-
+### 1. Na czym polega ta grupa
+
+W bezokoliczniku widzimy trzy elementy:
+
+```
+рекоменд - ова - ть
+   temat   cząstka  końcówka bezokolicznika
+```
+
+W czasie teraźniejszym **cząstka `-ова-` (lub `-ева-`) znika**, a w jej miejsce wchodzi **`-у-`**:
+
+```
+рекоменд - ова - ть   →   я рекоменд - у́ - ю
+```
+
+W rzeczywistości ta cząstka nie znika „bez śladu” — zamienia się w połączenie **`-уj-`**, które przed końcówką osobową zapisujemy po prostu jako **`-у-`**:
+
+* `рис-ова́-ть` → `рис-у́j-у` → **`рису́ю`**
+* `танц-ева́-ть` → `танц-у́j-у` → **`танцу́ю`**
+
+Końcówki osobowe są takie same jak w **I koniugacji**: `-ю, -ешь, -ет, -ем, -ете, -ют`.
+
+---
+
+### 2. Przepis: jak odmienić każdy czasownik tej grupy
+
+Weźmy `финанси́ровать` *(finansować)*:
+
+1. **Odcinamy `-ть`** → `финанси́рова-`
+2. **Odcinamy `-ова-`** → `финанси́р-`
+3. **Dodajemy `-у-` i końcówkę osoby** → `финанси́р-у-ю`
+
+To wszystko. Ten sam schemat działa dla `-евать`:
+
+1. `танцева́ть` → `танц-`
+2. `танц-` + `-у́-` + `-ю` → **`танцу́ю`**
+
+**Dlaczego w `-ировать` zostaje `-ир-`?** Bo `-ировать` to nie jest „`-ирова-` + `-ть`”, tylko `-ир-` (część zapożyczonego tematu) **+ `-ова-`**. Znika wyłącznie `-ова-`:
+
+```
+финанси́р - ова - ть
+   temat    cząstka
+```
+
+Dlatego mówimy `финанси́рую`, a **nie** „финансирю".
+
+---
+
+### 3. Odmiana — trzy wzorce
 
 | Osoba | рекомендова́ть *(rekomendować)* | танцева́ть *(tańczyć)* | финанси́ровать *(finansować)* |
 | :--- | :--- | :--- | :--- |
-| **я** | рекоменд**у́**ю | танц**у́**ю | финанси́р**у**ю |
-| **ты** | рекоменд**у́**ешь | танц**у́**ешь | финанси́р**у**ешь |
-| **он / она / оно** | рекоменд**у́**ет | танц**у́**ет | финанси́р**у**ет |
-| **мы** | рекоменд**у́**ем | танц**у́**ем | финанси́р**у**ем |
-| **вы** | рекоменд**у́**ете | танц**у́**ете | финанси́р**у**ете |
-| **они** | рекоменд**у́**ют | танц**у́**ют | финанси́р**у**ют |
+| **я** | рекоменду́ю | танцу́ю | финанси́рую |
+| **ты** | рекоменду́ешь | танцу́ешь | финанси́руешь |
+| **он / она / оно** | рекоменду́ет | танцу́ет | финанси́рует |
+| **мы** | рекоменду́ем | танцу́ем | финанси́руем |
+| **вы** | рекоменду́ете | танцу́ете | финанси́руете |
+| **они** | рекоменду́ют | танцу́ют | финанси́руют |
 
-Końcówki osobowe są takie same jak w **I koniugacji** (`-ю, -ешь, -ет, -ем, -ете, -ют`).
-
-**Czas przeszły** tworzymy od tematu z `-ова-`:
-
-* `рекомендова́л – рекомендова́ла – рекомендова́ло – рекомендова́ли`
-* `финанси́ровал – финанси́ровала – финанси́ровало – финанси́ровали`
+Trzy różne końcówki bezokolicznika, jedna identyczna odmiana.
 
 ---
 
-### 2. Jak rozpoznać te czasowniki
+### 4. Czas przeszły
 
-Jeśli bezokolicznik kończy się na:
+W czasie przeszłym **`-ова-` zostaje** — formy tworzymy od tematu bezokolicznika, dokładnie jak w polskim (`finansować → finansował`):
 
-* **-овать** → `рисова́ть`, `про́бовать`, `советова́ть`
-* **-евать** → `танцева́ть` *(i inne czasowniki z `-ева-`)*
-* **-ировать** → `тести́ровать`, `консульти́ровать`, `ностальги́ровать`
+| Rodzaj | Końcówka | финанси́ровать | рекомендова́ть |
+| :--- | :---: | :--- | :--- |
+| mężczyzna | **-л** | финанси́ровал | рекомендова́л |
+| kobieta | **-ла** | финанси́ровала | рекомендова́ла |
+| nijaki | **-ло** | финанси́ровало | рекомендова́ло |
+| liczba mnoga | **-ли** | финанси́ровали | рекомендова́ли |
 
-…to prawie zawsze znaczy, że w odmianie pojawi się `-у-`.
-
-> **Najważniejsza różnica:** w czasownikach na `-ировать` cząstka `-ир-` **nie znika** — znika tylko `-ова-`:
-> `финанси́р-ова-ть` → `я финанси́р-у-ю` *(nie: финансирю)*.
+> **Zapamiętaj różnicę:** teraźniejszość gubi `-ова-` (`я финанси́рую`), przeszłość ją zachowuje (`я финанси́ровал`).
 
 ---
 
-### 3. Nowe czasowniki od rzeczowników
+### 5. Tworzenie czasowników od rzeczowników
 
-Rosyjski chętnie tworzy czasowniki od rzeczowników. Dwa najczęstsze schematy to **+ -ОВА-** i **+ -ИРОВА-**.
+Rosyjski bardzo produktywnie tworzy czasowniki od rzeczowników — dwa najczęstsze schematy to **`+ -ОВА-`** i **`+ -ИРОВА-`**.
 
 #### + -ОВА-
 
@@ -69,71 +114,83 @@ Rosyjski chętnie tworzy czasowniki od rzeczowników. Dwa najczęstsze schematy 
 | **рефо́рма** | реформи́ровать | reformować |
 | **рекла́ма** | реклами́ровать | reklamować |
 
+**Który schemat wybrać?** Nie ma reguły bez wyjątków, ale widać wyraźną tendencję:
+
+* rzeczowniki **międzynarodowe** (тест, план, контроль, программа, экспорт) → **`-ировать`**
+* rzeczowniki **rodzime i abstrakcyjne** (совет, риск, протест, интерес) → **`-овать`**
+
 ---
 
-### 4. Słownictwo: czasowniki z planszy
+### 6. Akcent
 
-| Czasownik (Cyrylica) | Wymowa (uproszczona) | Znaczenie (Polski) |
+W bezokolicznikach z `-ова́ть` akcent pada na `-ва́-`. W czasie teraźniejszym często przesuwa się on na `-у́-`:
+
+* `рисова́ть → рису́ю`, `танцева́ть → танцу́ю`, `целова́ть → целу́ю`
+
+Ale nie zawsze — jeśli akcent w bezokoliczniku stoi wcześniej, zwykle zostaje na miejscu:
+
+* `про́бовать → про́бую`, `сове́товать → сове́тую`
+
+W czasownikach na `-и́ровать` akcent jest stabilny i zostaje na `-и́-` przez całą odmianę:
+
+* `финанси́ровать → финанси́рую, финанси́руешь, финанси́руют`
+
+---
+
+### 7. Aspekt — pary czasowników
+
+Większość tych czasowników ma formę niedokonaną i dokonaną. Formę dokonaną najczęściej tworzy się przez **dodanie przedrostka**:
+
+| Niedokonany | Dokonany | Polski |
 | :--- | :--- | :--- |
-| **фотографи́ровать** | fatagrafirawać | fotografować |
-| **импорти́ровать** | importirawać | importować |
-| **экспорти́ровать** | eksportirawać | eksportować |
-| **регули́ровать** | regulirawać | regulować |
-| **инвести́ровать** | inwiestirawać | inwestować |
-| **финанси́ровать** | finansirawać | finansować |
-| **эмигри́ровать** | emigrirawać | emigrować |
-| **рекомендова́ть** | riekamiendować | rekomendować / polecać |
-| **гаранти́ровать** | garantirawać | gwarantować |
-| **опери́ровать** | opierirawać | operować |
-| **организова́ть** | organizować | organizować |
-| **тренирова́ть** | trienirawać | trenować |
-| **консульти́ровать** | konsultirawać | konsultować |
-| **путеше́ствовать** | putieszestwować | podróżować |
-| **про́бовать** | probować | próbować |
-| **танцева́ть** | tancewać | tańczyć |
-| **рисова́ть** | risować | rysować |
-| **целова́ть** | ciełować | całować |
+| **фотографи́ровать** | сфотографи́ровать | fotografować |
+| **тести́ровать** | протести́ровать | testować |
+| **критикова́ть** | раскритикова́ть | krytykować |
+| **финанси́ровать** | профинанси́ровать | finansować |
+| **инвести́ровать** | проинвести́ровать | inwestować |
+| **тренирова́ть** | натренирова́ть | trenować |
+| **консульти́ровать** | проконсульти́ровать | konsultować |
+| **рекомендова́ть** | порекомендова́ть | rekomendować |
+| **рисова́ть** | нарисова́ть | rysować |
+| **целова́ть** | поцелова́ть | całować |
+| **про́бовать** | попро́бовать | próbować |
+| **танцева́ть** | потанцева́ть | tańczyć |
+
+Dwie ważne osobliwości:
+
+* **`организова́ть`** jest czasownikiem **dokonanym**; jego para niedokonana to `организо́вывать` (inna grupa).
+* **`гаранти́ровать`** bywa używany w obu aspektach — znaczenie wynika z kontekstu.
 
 ---
 
-### 5. Uwagi i pułapki
+### 8. Pułapki
 
-* **`танцева́ть` ma `-ева-`, nie `-ова-`** — ale zasada jest ta sama: `я танц**у́**ю`, `они танц**у́**ют`.
-* **`организова́ть`** odmienia się regularnie (`я организу́ю`), choć rzeczownik to `организа́ция`.
-* **`путеше́ствовать`** i **`рисова́ть`** mają krótki temat, ale końcówka zawsze `-ую`: `путеше́ствую`, `рису́ю`.
-* **`про́бовать` → `про́бую`**, a forma dokonana `попробова́ть` → `попробу́ю`.
-* **`целова́ть`** (całować kogoś) vs **`целова́ться`** (całować się): `Они́ целу́ются.`
-* **Nie mylić** `рабо́тать` *(pracować)* z nieistniejącym `работова́ть`.
-* Wymowa `-ировать` jest długa: `консульти́ровать` = *konsultirawać*, z akcentem na `-и́-`.
+* **`танцева́ть` ma `-ева-`, nie `-ова-`** — ale zasada jest identyczna: `я танцу́ю`, `они танцу́ют`.
+* **`путеше́ствовать`** ma długi, ale regularny temat: `путеше́ствую`, `путеше́ствуешь`.
+* **`целова́ть`** to „całować kogoś" (kogo? — biernik). „Całować się" to **`целова́ться`**: `Они́ целу́ются.`
+* **Nie mylić grup:** `рабо́тать` *(pracować)* należy do czasowników na `-ать`, nie na `-овать`. Forma „работова́ть" nie istnieje.
+* **`про́бовать` → `про́бую`**, a dokonane `попро́бовать` → `попро́бу́ю`.
+* W `-ировать` nigdy nie „skracaj" tematu: `консульти́ровать → консульти́рую` *(nie: консультрую)*.
 
 ---
 
-### 6. Ćwiczenie: Что они делают?
+### 9. Przykłady w zdaniach
 
-**Model:** `Ма́ма` → `Ма́ма контроли́рует, что де́лает ребёнок.`
+* `Я финанси́рую э́тот прое́кт.` *(Finansuję ten projekt.)*
+* `Она́ прекра́сно танцу́ет.` *(Ona świetnie tańczy.)*
+* `Мы путеше́ствуем ка́ждое ле́то.` *(Podróżujemy każdego lata.)*
+* `Они́ рекоменду́ют э́тот рестора́н.` *(Polecają tę restaurację.)*
+* `Ты ча́сто фотографи́руешь?` *(Często fotografujesz?)*
+* `Вчера́ я организова́л встре́чу.` *(Wczoraj zorganizowałem spotkanie.)*
+* `Он хорошо́ рису́ет, но сего́дня не рисова́л.` *(On dobrze rysuje, ale dzisiaj nie rysował.)*
 
-Uzupełnij czasownikami z sekcji 4 i 3:
+---
 
-| Kto? | Przykładowa odpowiedź |
-| :--- | :--- |
-| **фото́граф** | фотографи́рует |
-| **тури́ст** | путеше́ствует / фотографи́рует |
-| **худо́жник** | рису́ет |
-| **балери́на** | танцу́ет |
-| **банк** | финанси́рует / инвести́рует |
-| **муж и жена́** | целу́ются |
-| **врач** | опери́рует / консульти́рует |
-| **тре́нер** | трениру́ет |
-| **журнали́сты** | фотографи́руют |
-| **ме́неджер** | организу́ет / контроли́рует |
-| **полице́йские** | регули́руют (движе́ние) |
-| **па́рень и де́вушка** | целу́ются / танцу́ют |
+### Ściąga
 
-#### Uzupełnij zdania (ćwiczenie 5 z planszy)
-
-1. Почему́ тури́сты всё **фотографи́руют**?
-2. Я всё **организу́ю**, а вы то́лько **критику́ете**!
-3. Я люблю́ фитне́с. Меня́ **трениру́ет** персональный тре́нер.
-4. Экономи́сты **прогнози́руют** кри́зис. Что вы **плани́руете** де́лать?
-5. У меня́ о́чень интере́сная рабо́та. Я **тести́рую** но́вые компью́терные и́гры.
-6. Снача́ла лю́ди **эмигри́руют**, а пото́м **ностальги́руют**.
+| Końcówka bezokolicznika | Co się dzieje | Przykład |
+| :--- | :--- | :--- |
+| **-овать** | `-ова-` → `-у-` | `рисова́ть → рису́ю` |
+| **-евать** | `-ева-` → `-у-` | `танцева́ть → танцу́ю` |
+| **-ировать** | `-ова-` → `-у-`, `-ир-` zostaje | `финанси́ровать → финанси́рую` |
+| **czas przeszły** | `-ова-` zostaje | `финанси́ровал` |

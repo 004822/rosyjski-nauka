@@ -153,7 +153,9 @@ Praktyczne słownictwo i zwroty związane z poruszaniem się po mieście, transp
 
 | Słowo / wyrażenie (Cyrylica) | Wymowa (uproszczona) | Znaczenie (Polski) | Rodzaj |
 | :--- | :--- | :--- | :---: |
+| **гости́ница** | gastinica | hotel | ż |
 | **хо́стел** | chostel | hostel | m |
+| **бассе́йн** | bassiejn | basen | m |
 | **кварти́ра** | kwartira | mieszkanie | ż |
 | **но́мер** | nomier | pokój (hotelowy) | m |
 | **одноме́стный но́мер** | adnamiesny nomier | pokój jednoosobowy | m |
